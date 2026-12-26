@@ -268,7 +268,7 @@
   },
   {
     "name": "Theophony Radio",
-    "url": "https://mediatechnica.com:8002/theophony_tamil.mp3",
+    "url": "https://stream.theophony.com/listen/theophony_tamil_radio/radio.aac",
     "logo": "https://i.ibb.co/Q359qxRV/logo.webp",
     "genre": "Tamil Christian",
     "metadata": true
